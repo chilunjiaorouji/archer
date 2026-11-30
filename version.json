@@ -1,5 +1,5 @@
-﻿{
-  "version": "2026.11.28.3",
+{
+  "version": "2026.11.30.1",
   "apk": "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
-  "note": "首次启用在线更新"
+  "note": "新增雷达右上角、任务箭头、通关自动存档、弹夹显示"
 }
