@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.30.8",
+    "version":  "2026.11.30.9",
     "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
     "game":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/game.dat",
-    "note":  "武器升级价格按战力重做；武士刀范围独立；霰弹枪射速3发/秒、装填随级加快；射程属性对近战生效"
+    "note":  "修复 1.9 缺失武器函数的问题；商店升级价格按战力重做"
 }
