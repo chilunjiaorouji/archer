@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.30.7",
+    "version":  "2026.11.30.8",
     "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
     "game":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/game.dat",
-    "note":  "怪物全难度上调；金币收入约降三成；每层大怪 6→8，单层耗时约 +55%"
+    "note":  "武器升级价格按战力重做；武士刀范围独立；霰弹枪射速3发/秒、装填随级加快；射程属性对近战生效"
 }
