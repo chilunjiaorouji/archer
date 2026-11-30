@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.30.3",
-    "file":  "Archer-Android-1.4.apk",
-    "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android-1.4.apk",
-    "note":  "主界面左下角红色版本号；更新包文件名带版本号"
+    "version":  "2026.11.30.4",
+    "file":  "Archer-Android-1.5.apk",
+    "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android-1.5.apk",
+    "note":  "更新检测改用实时代理（修复 jsDelivr 缓存导致检测不到新版本）"
 }
