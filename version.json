@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.30.6",
+    "version":  "2026.11.30.7",
     "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
     "game":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/game.dat",
-    "note":  "电脑版支持在线更新（热替换 game.dat）"
+    "note":  "怪物全难度上调；金币收入约降三成；每层大怪 6→8，单层耗时约 +55%"
 }
