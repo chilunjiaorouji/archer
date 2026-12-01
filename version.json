@@ -1,7 +1,7 @@
 {
-    "version":  "0.01.02",
-    "build":  1,
+    "version":  "0.01.03",
+    "build":  2,
     "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
     "game":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/game.dat",
-    "note":  "版本号改为 0.01.02；新增暴击与流血系统；武器升级价格按战力重做"
+    "note":  "左下角新增更新提示；左侧新增可翻页的更新公告；电脑版移除退出游戏按钮"
 }
