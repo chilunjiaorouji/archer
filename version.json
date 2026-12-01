@@ -1,6 +1,7 @@
 {
-    "version":  "2026.11.30.10",
+    "version":  "0.01.02",
+    "build":  1,
     "apk":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/Archer-Android.apk",
     "game":  "https://raw.githubusercontent.com/chilunjiaorouji/archer/main/game.dat",
-    "note":  "电脑版启动时自动检查并更新；修复商店武器函数缺失；升级价格按战力重做"
+    "note":  "版本号改为 0.01.02；新增暴击与流血系统；武器升级价格按战力重做"
 }
